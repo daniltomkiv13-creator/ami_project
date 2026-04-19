@@ -1,0 +1,10 @@
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+            targetNamespace="http://midpoint.example.com/xml/ns/schema/ext"
+            elementFormDefault="qualified">
+
+    <xsd:simpleType name="ZkratkaAMIType">
+        <xsd:restriction base="xsd:string"/>
+    </xsd:simpleType>
+
+    <xsd:element name="zkratkaAMI" type="xsd:string"/>
+</xsd:schema>
